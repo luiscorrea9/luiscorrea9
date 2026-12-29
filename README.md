@@ -1,36 +1,46 @@
-# Luis Correa
+<p align="center">
+  <img src="./banner.svg" alt="Luis Correa, Ingeniero de Sistemas y Desarrollador Full Stack" width="100%">
+</p>
 
-**Ingeniero de Sistemas | Desarrollador Full Stack**
+<p align="center">
+  <a href="https://www.linkedin.com/in/luis-correa-b44b8717b"><img src="https://img.shields.io/badge/LinkedIn-Luis_Correa-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Full_Stack-Backend_y_Frontend-0f5c6e?style=for-the-badge" alt="Full Stack">
+</p>
 
-Ingeniero de Sistemas de la Universidad de la Costa. Desarrollo aplicaciones web de principio a fin: APIs, paneles de administración, interfaces y despliegue en AWS.
+Ingeniero de Sistemas de la Universidad de la Costa. Desarrollo aplicaciones web de principio a fin, desde la base de datos hasta la interfaz.
 
-## Tecnologías
+## Lenguajes
 
-| Área | Herramientas |
-| --- | --- |
-| Backend | Java, Spring Boot, Node.js, NestJS |
-| Frontend | TypeScript, React, Astro, Tailwind CSS |
-| Bases de datos | MySQL, MongoDB |
-| Infraestructura | AWS, Docker, Terraform, GitHub Actions |
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=java" width="56" alt="Java"><br><b>Java</b></td>
+    <td>Lo uso en el backend con <b>Spring Boot</b>: APIs REST, seguridad con Spring Security y JWT, y acceso a datos con JPA.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=ts" width="56" alt="TypeScript"><br><b>TypeScript</b></td>
+    <td>Lo uso en los dos lados: <b>NestJS</b> para servicios organizados en módulos y <b>React</b> para interfaces con datos tipados.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="56" alt="JavaScript"><br><b>JavaScript</b></td>
+    <td>Mi base en la web: servidores con <b>Node.js</b> e interfaces interactivas con <b>React</b>.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="56" alt="SQL"><br><b>SQL</b></td>
+    <td>Modelado y consulta de datos relacionales con <b>MySQL</b>.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html,css" width="104" alt="HTML y CSS"><br><b>HTML y CSS</b></td>
+    <td>Sitios adaptables a cualquier pantalla con <b>Astro</b> y <b>Tailwind CSS</b>.</td>
+  </tr>
+</table>
 
-## Proyectos destacados
+## Herramientas
 
-### [Blacky](https://github.com/luiscorrea9/blacky-backend)
-Backend de una tienda de suplementos en línea. Incluye autenticación con JWT, roles y permisos, gestión de marcas y categorías, y carga de archivos a Amazon S3.
-`Java` `Spring Boot` `MySQL` `Docker` `Terraform`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,nestjs,nodejs,react,astro,tailwind" alt="Spring Boot, NestJS, Node.js, React, Astro y Tailwind CSS"><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,docker,terraform,githubactions" alt="MySQL, MongoDB, AWS, Docker, Terraform y GitHub Actions">
+</p>
 
-### [API de productos](https://github.com/luiscorrea9/backend_diplom)
-API REST para administrar usuarios, categorías y productos, con acceso protegido por roles.
-`TypeScript` `NestJS` `MongoDB` `Docker`
+## Algunos proyectos
 
-### Gestor de tareas: [interfaz](https://github.com/luiscorrea9/frontend_web) y [API](https://github.com/luiscorrea9/backend_web)
-Aplicación para crear y administrar tareas, con la interfaz y el servidor en repositorios separados.
-`TypeScript` `React` `NestJS` `MongoDB`
-
-### [Portafolio](https://github.com/luiscorrea9/portfolio)
-Sitio personal en español e inglés, con tema claro y oscuro.
-`Astro` `Tailwind CSS`
-
-## Contacto
-
-[LinkedIn](https://www.linkedin.com/in/luis-correa-b44b8717b)
+[Blacky](https://github.com/luiscorrea9/blacky-backend) (Java) · [API de productos](https://github.com/luiscorrea9/backend_diplom) (TypeScript) · [Gestor de tareas](https://github.com/luiscorrea9/frontend_web) (TypeScript) · [Portafolio](https://github.com/luiscorrea9/portfolio) (Astro)
