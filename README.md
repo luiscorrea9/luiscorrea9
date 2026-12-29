@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Luis Correa, Systems Engineer and Full Stack Developer" width="100%">
+  <img src="./banner-en.svg" alt="Luis Correa, Systems Engineer and Full Stack Developer" width="100%">
 </p>
 
 <p align="center">
